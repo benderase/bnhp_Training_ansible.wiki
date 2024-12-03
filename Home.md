@@ -5,6 +5,9 @@ Some links for info and read
 ### Ansible Principles (by-ChatGPT)
 [https://github.com/benderase/bnhp_Training_ansible/wiki/Ansible-Principles-(by-ChatGPT)](https://github.com/benderase/bnhp_Training_ansible/wiki/Ansible-Principles-(by-ChatGPT))
 
+### Ansible Frequently used tasks with RHEL
+[https://github.com/benderase/bnhp_Training_ansible/wiki/Frequently-used-tasks-with-RHEL](https://github.com/benderase/bnhp_Training_ansible/wiki/Frequently-used-tasks-with-RHEL)
+
 ### 📄 What is YAML?
 [https://circleci.com/blog/what-is-yaml-a-beginner-s-guide/](https://circleci.com/blog/what-is-yaml-a-beginner-s-guide/)
 
